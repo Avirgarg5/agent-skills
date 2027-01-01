@@ -13,7 +13,7 @@ Each entry is the skill's `SKILL.md` only. Helper scripts, engine code and refer
 
 In Antigravity, open the project selector in the message box, choose **Remote > GitHub Repositories**, connect GitHub if it asks, and pick `Avirgarg5/agent-skills`. The repo's `.agents/skills/` then loads as workspace skills.
 
-## Skills (483)
+## Skills (484)
 
 - 3d-modeling
 - 3d-web-experience
@@ -484,6 +484,7 @@ In Antigravity, open the project selector in the message box, choose **Remote > 
 - voice-ai-development
 - voiceover
 - voiceover-engines
+- viraj-hinglish-voiceover
 - voxel-art
 - vr-ar-development
 - vue-nuxt
