@@ -7,6 +7,12 @@ Antigravity loads skills from an attached repository, so attaching this repo giv
 
 The skills come from the **SKILLS** folder in Google Drive (one folder per skill), plus the skill packs unpacked from that same folder: `skills-for-antigravity`, `remotion-dev-skills`, `ffmpeg-skill`, `ai-design-skills`, `secrets-management`. Frontmatter is unchanged from the source.
 
+Each entry is the skill's `SKILL.md` only. Helper scripts, engine code and reference trees that came inside the original packs are not included, because Antigravity only needs `SKILL.md` to load a skill.
+
+## How to use
+
+In Antigravity, open the project selector in the message box, choose **Remote > GitHub Repositories**, connect GitHub if it asks, and pick `Avirgarg5/agent-skills`. The repo's `.agents/skills/` then loads as workspace skills.
+
 ## Skills (483)
 
 - 3d-modeling
